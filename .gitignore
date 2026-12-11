@@ -1,0 +1,24 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Build & release artifacts
+dist/
+build/
+*.zip
+checksums.txt
+RELEASE_NOTES.md
